@@ -10,7 +10,7 @@ The best way to prepare for building your Tilt Drone is to have a clean environm
 * Have a clean desk to work on
 * Layout the parts you'll need next
 * Keep screws and other small parts from falling / rolling off your desk by keeping them in small containers, zipbags or bowls 
-* Read through the manuals before you build. Whenever you have a question about a later step, you won't have to look for it during your build
+* Read through the manuals before you build. It will result in less questions during your build.
 * Check that you have all the parts you need
 * Make sure everything is safe(ly placed) such as your soldering iron, etc. 
 
