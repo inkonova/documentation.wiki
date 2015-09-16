@@ -14,6 +14,17 @@ The best way to prepare for building your Tilt Drone is to have a clean environm
 * Check that you have all the parts you need
 * Make sure everything is safe(ly placed) such as your soldering iron, etc. 
 
+**Tools Needed:**
+Depending on the parts / products you ordered, you might find the following tools useful or necessary:
+- Soldering iron + tin + flux (preferably the no-cleaning-required dispenser)
+- M2 screwdriver
+- M3 screwdriver
+- Philips screwdriver
+- Wrench or Hobby Tool for holding the M2/M3 nuts
+- Wire stripper
+- Measuring Tape (useful for checking the right size screws, standoffs, etc)
+- Electrical Insulation Tape (Optional. Example: Kapton Polyimide)
+- Some common sense (not much, but a bit is useful)
 
 ### 2. [[Parts List]]
 For a complete overview of parts and their specifications.
