@@ -17,13 +17,13 @@ The best way to prepare for building your Tilt Drone is to have a clean environm
 
 ### 2. [[Parts List]]
 For a complete overview of parts and their specifications.
-Click here
 
-### 3. PDB Manual
+### 3. [[PDB Manual]]
+Ordered the PDB along with your Tilt Drone frame?
+This describes the steps to build the Power Distribution Board.
 
+### 4. [[Assembly Manual]]
+This manual describes the steps to assemble your Tilt Drone ARF or 3DP frame.
 
-### 4. Assembly Manual
-
-
-### 5. Cleanflight Manual
-
+### 5. [[Cleanflight Manual]]
+This manual describes how to set up the Tilt Drone software (based on Cleanflight).
