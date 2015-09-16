@@ -15,6 +15,7 @@ The best way to prepare for building your Tilt Drone is to have a clean environm
 * Make sure everything is safe(ly placed) such as your soldering iron, etc. 
 
 **Tools Needed:**
+
 Depending on the parts / products you ordered, you might find the following tools useful or necessary:
 - Soldering iron + tin + flux (preferably the no-cleaning-required dispenser)
 - M2 screwdriver
