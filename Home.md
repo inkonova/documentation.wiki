@@ -15,8 +15,9 @@ The best way to prepare for building your Tilt Drone is to have a clean environm
 * Make sure everything is safe(ly placed) such as your soldering iron, etc. 
 
 
-### 2. Parts List
-
+### 2. [[Parts List]]
+For a complete overview of parts and their specifications.
+Click here
 
 ### 3. PDB Manual
 
