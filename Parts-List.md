@@ -1,3 +1,8 @@
+# Video Guides
+
+[Build Video Part 1: Components List](https://www.youtube.com/watch?v=ootT48oU7JE)
+
+
 # Parts List
 
 ## Plates
