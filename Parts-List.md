@@ -2,6 +2,7 @@
 
 [Build Video Part 1: Components List](https://www.youtube.com/watch?v=ootT48oU7JE)
 
+[Belt Tensioning Procedure](https://www.youtube.com/watch?v=xFE_J5yGCDE)
 
 # Parts List
 
